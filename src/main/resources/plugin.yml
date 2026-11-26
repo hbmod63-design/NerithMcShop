@@ -1,0 +1,13 @@
+name: NerithMcShops
+version: 1.0.0
+main: com.nerith.shops.NerithMcShops
+api-version: '1.21'
+author: Nerith
+description: شوب بالقرويين مع واجهة إعداد وشراء
+commands:
+  create:
+    description: إنشاء شوب
+    usage: /create shop [اسم_اللاعب]
+  delete:
+    description: حذف الشوب الذي تنظر إليه
+    usage: /delete shop
